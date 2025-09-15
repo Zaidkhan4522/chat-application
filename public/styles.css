@@ -1,0 +1,27 @@
+:root{ --bg:#f7f8fb; --panel:#fff; --accent:#2563eb; --muted:#6b7280; --shadow: 0 6px 18px rgba(15,23,42,0.06); }
+*{box-sizing:border-box} body,html{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#111;background:var(--bg)}
+.app{display:flex;height:100vh;gap:16px;padding:16px}
+.sidebar{width:300px;background:var(--panel);border-radius:12px;padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.brand{font-weight:700;font-size:20px;color:var(--accent);margin-bottom:12px}
+.auth input, .auth select{width:100%;padding:8px;margin-bottom:8px;border:1px solid #e5e7eb;border-radius:8px}
+.row{display:flex;gap:8px}
+.auth button{flex:1;padding:8px;border:none;background:var(--accent);color:#fff;border-radius:8px;cursor:pointer}
+.rooms, .users{margin-top:12px;flex:1;overflow:auto}
+.rooms h4, .users h4{margin:0 0 8px 0;color:var(--muted);font-size:13px}
+#roomsList li, #usersList li{list-style:none;padding:6px;border-radius:6px;margin-bottom:6px;background:#fafafa;border:1px solid #f1f5f9;cursor:pointer}
+#roomsList li small{float:right;color:var(--muted);font-size:12px}
+
+.chat{flex:1;display:flex;flex-direction:column;background:var(--panel);border-radius:12px;padding:12px;box-shadow:var(--shadow)}
+.chatHeader{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;border-bottom:1px solid #f1f5f9}
+.notice{font-size:13px;color:var(--muted)}
+.messages{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.msg{max-width:75%;padding:10px;border-radius:10px;background:#f3f4f6;border:1px solid #ececec}
+.msg.me{align-self:flex-end;background:#dbeafe}
+.msg .meta{font-size:12px;color:var(--muted);margin-bottom:6px}
+.system{font-style:italic;color:var(--muted);font-size:13px;text-align:center}
+
+.msgForm{display:flex;gap:8px;padding:8px;border-top:1px solid #f1f5f9}
+.msgForm input{flex:1;padding:10px;border:1px solid #e5e7eb;border-radius:8px}
+.msgForm button{padding:10px 14px;border:none;background:var(--accent);color:#fff;border-radius:8px;cursor:pointer}
+
+@media (max-width:900px){ .app{flex-direction:column;padding:8px} .sidebar{width:100%} .messages{max-height:60vh} }
