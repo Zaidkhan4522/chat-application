@@ -1,5 +1,8 @@
 // client.js - modern UI interactions
 const socket = io();
+"scripts": {
+  "build": "react-scripts build"
+}
 
 // Simple prompt for username & room (replace with proper UI in production)
 let username = sessionStorage.getItem('username') || prompt('Enter your name') || ('User'+Math.floor(Math.random()*1000));
